@@ -2,8 +2,10 @@
 ## Empezar a jugar a League of Legends
 Muchos factores entran en juego para triunfar en los Campos de la Justicia. En la guía de nuevo usuario, aprenderéis a controlar a vuestro campeón, conoceréis las estructuras que os encontraréis en el campo de batalla y disfrutaréis del tutorial. Cuando estéis preparados, podréis incluso participar en vuestra primera partida competitiva de League of Legends.
 
+[![Esto es un link](https://lolstatic-a.akamaihd.net/frontpage/apps/prod/LolGameInfo-Harbinger/es_ES/b49c208c106c3566ac66bc70dc62993c84c0511e/assets/assets/images/gi-landing-top.jpg)](https://euw.leagueoflegends.com/es/game-info/get-started/)
+## Campeones y objetos
+League of Legends cuenta con un plantel de campeones en constante crecimiento, cada uno con un diseño y un estilo de juego únicos. Aquí podréis ver el plantel actual y conocer más detalles sobre los personajes que os interesen.
 
-[![Esto es un link](http://www.hospitalveterinarioasturias.com/wp-content/uploads/2019/04/HVA-la-nariz-de-los-perros-1-1024x833.jpg)](http://www.google.es)
 
 | Tables        | Are           |
 | ------------- |-------------:|
