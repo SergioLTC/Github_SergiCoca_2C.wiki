@@ -1,0 +1,27 @@
+# Welcome to the Github_SergiCoca_2C wiki!
+## Hola
+### Que tal
+
+
+* fhfgh
+* dfdgf
+* dfgdf
+
+`if kjdhfgkf`
+`else dfgkxdjgf`
+> ckfgjhfkgjdhkgfjdhgkjdhkjdhfgkdjhgkdjghdkjgh kdhgk jdhkdhk jdkfgjhdkjghfkghdkgj h
+
+
+[![Esto es un link](http://www.hospitalveterinarioasturias.com/wp-content/uploads/2019/04/HVA-la-nariz-de-los-perros-1-1024x833.jpg)](http://www.google.es)
+
+| Tables        | Are           |
+| ------------- |-------------:|
+| col 3 is      | right-aligned |
+| col 2 is      | centered      |
+| zebra stripes | are neat      |
+
+ddfgdfg | dfghfghgh
+--- | ---
+ddfgdfg | dfghfghgh
+ddfgdfg | dfghfghgh
+
