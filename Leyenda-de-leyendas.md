@@ -22,3 +22,5 @@ Faker es uno de los dos únicos jugadores de la historia en haber ganado el Camp
 | Equipo | 	SK Telecom T1      |
 | Ligas | 	LCK     |
 | Plataformas de transmisión | Twitch     |
+
+[Página siguiente](Primera)
