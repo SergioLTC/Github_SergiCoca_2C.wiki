@@ -23,4 +23,4 @@ Faker es uno de los dos únicos jugadores de la historia en haber ganado el Camp
 | Ligas | 	LCK     |
 | Plataformas de transmisión | Twitch     |
 
-[Página siguiente](Primera)
+[Página siguiente](https://github.com/SergioLTC/Github_SergiCoca_2C/wiki/League-of-Legends)
