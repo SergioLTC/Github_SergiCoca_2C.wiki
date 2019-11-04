@@ -1,8 +1,4 @@
-# Welcome to the Github_SergiCoca_2C wiki!
-## Hola
-### Que tal
-
-
+![Titulo](https://www.freelogovectors.net/wp-content/uploads/2018/03/League-of-legends-logo.png)
 * fhfgh
 * dfdgf
 * dfgdf
